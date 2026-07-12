@@ -1,4 +1,4 @@
-# Justworks Outbound Radar (prototype)
+# Outbound_Trigger_based_Recently_Funded (prototype)
 
 Pulls **recently filed SEC Form D filings** (private raises) **live** from EDGAR,
 drops investment funds / SPVs to keep real operating companies, enriches them with
