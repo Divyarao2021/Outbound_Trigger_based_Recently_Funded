@@ -1,5 +1,5 @@
 """
-Outbound Radar - prototype
+Outbound_Trigger_based_Recently_Funded - prototype
 ------------------------------------
 Pulls RECENTLY FILED SEC Form D filings (private capital raises) LIVE from EDGAR,
 filters out investment funds / SPVs to keep operating companies, then scores each
